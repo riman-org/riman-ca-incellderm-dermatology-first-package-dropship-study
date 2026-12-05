@@ -862,5 +862,9 @@
       ],
       "conclusion": "L'INCELLDERM Dermatology First Package EX démontre une adaptation microclimatique et des performances sensorielles supérieures sur le marché canadien, en particulier pour les types de peau sensibles et post-procédure. Cependant, le NPS négatif (-10,0) et la faible confiance dans certaines affirmations de brevets mettent en évidence des barrières significatives à l'adoption pour le modèle de drop-shipping sans stock. Le succès ne dépend pas de la concurrence par les prix, mais de l'autonomisation éducative ; fournir aux planificateurs des données cliniques robustes et des récits d'ingrédients transparents sera déterminant pour convertir les parties prenantes hésitantes en défenseurs loyaux. Les itérations futures devraient se concentrer sur l'amélioration de la crédibilité de la marque grâce à des communications de conformité vérifiées par Santé Canada et des outils numériques simplifiés pour le réapprovisionnement basé sur des consultations."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
